@@ -1,0 +1,36 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "sample_robot_route"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            77.5946,
+            12.9716
+          ],
+          [
+            77.59465,
+            12.97165
+          ],
+          [
+            77.5947,
+            12.9717
+          ],
+          [
+            77.59475,
+            12.97175
+          ],
+          [
+            77.5948,
+            12.9718
+          ]
+        ]
+      }
+    }
+  ]
+}

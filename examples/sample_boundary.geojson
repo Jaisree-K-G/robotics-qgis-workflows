@@ -1,0 +1,38 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "sample_mission_boundary"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.59455,
+              12.97155
+            ],
+            [
+              77.59485,
+              12.97155
+            ],
+            [
+              77.59485,
+              12.97185
+            ],
+            [
+              77.59455,
+              12.97185
+            ],
+            [
+              77.59455,
+              12.97155
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

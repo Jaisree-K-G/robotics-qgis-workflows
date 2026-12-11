@@ -1,0 +1,36 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Simulated GNSS track"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            77.5946,
+            12.9716
+          ],
+          [
+            77.59465,
+            12.97165
+          ],
+          [
+            77.59474,
+            12.9717
+          ],
+          [
+            77.59488,
+            12.97175
+          ],
+          [
+            77.5948,
+            12.9718
+          ]
+        ]
+      }
+    }
+  ]
+}

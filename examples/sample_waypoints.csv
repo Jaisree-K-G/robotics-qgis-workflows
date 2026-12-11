@@ -1,0 +1,6 @@
+id,latitude,longitude,type
+1,12.9716,77.5946,start
+2,12.97165,77.59465,waypoint
+3,12.9717,77.5947,waypoint
+4,12.97175,77.59475,waypoint
+5,12.9718,77.5948,end
