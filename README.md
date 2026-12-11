@@ -13,6 +13,8 @@ The blue line connects the planned waypoints. Amber traces the simulated positio
 3. Add [the waypoint CSV](examples/sample_waypoints.csv) as a delimited text layer. Choose **longitude** for X, **latitude** for Y and **EPSG:4326** as its geometry CRS. Label the points by **id**. These five points belong to the plan.
 4. Run **Extract vertices** on the simulated track. In **Select by Location**, select extracted points that are **disjoint** from the boundary. Expect one selected point, the fourth fix (vertex index 3). It lies east of the polygon. Both ends of the track are inside.
 
+   **Expected result:** Fix 4 is 3.26 m beyond the eastern boundary and 10.30 m from the nearest point on the planned route (EPSG:32643).
+
 ## What to take back to the robot
 
 Checking only the start and finish would miss this excursion. The map shows where to inspect the recording. To investigate the cause on a real vehicle, compare the timestamps of the position estimates, requested path and steering response around the first crossing.
